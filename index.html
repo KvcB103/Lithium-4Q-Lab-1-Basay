@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>4Q-Laboratory-1</title>
+
+    <meta charset="UTF-8">
+    <meta name="author" content="Kendra">
+
+</head>
+
+<body>
+    <form name="personal-info" action="checkout.html" onsubmit="return validateForm();">
+        <label for="username">Input your name:</label>
+        <input type="text" name="username" id="username" required>
+
+        <br><br>
+
+        <label for="apples">How many apples(Php20):</label>
+        <input type="number" name="apples" id="apples" min="0" required>
+
+        <br><br>
+
+        <label for="bananas">How many bananas(Php25):</label>
+        <input type="number" name="bananas" id="bananas" min="0" required>
+
+        <br><br>
+
+        <label for="money">How money do you have?:</label>
+        <input type="number" name="money" id="money" min="0" required>
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+    <script src="index.js"></script>
+</body>
+
+</html>
